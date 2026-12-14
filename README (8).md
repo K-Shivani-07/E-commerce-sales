@@ -157,11 +157,4 @@ This project was completed as part of a structured data analytics learning progr
 
 ---
 
-##  Connect
-
-- LinkedIn :  www.linkedin.com/in/gouri-sharma-702117293
-- Email: 34shgouri@gmail.com 
-
----
-
 ⭐ If you found this project useful, consider giving it a star!
